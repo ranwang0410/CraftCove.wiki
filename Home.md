@@ -1,1 +1,2 @@
-Welcome to the CraftCove wiki!
+# Welcome to the CraftCove wiki!
+
