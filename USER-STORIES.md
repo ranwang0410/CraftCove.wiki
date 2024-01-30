@@ -35,14 +35,22 @@
 - As a authenticated user, when I click the shop manage button, I can delete button and delete the product I created.
 
 # Feature: Shopping Cart
+
 ## 1. View all the product in shopping cart
-- As a unauthenticated user or authenticated user, I want to view all products added to their cart.
+- As a unauthenticated user or authenticated user, I want to view all products added to my cart.
+- In the shopping cart, I can see the shop name, product name, quantity, desc, image.
+- When I click the image or desc, I want redirect to the product detail page.
+- I want click the check out from only this shop button to buy specify product.
+- It should have a proceed to checkout button to buy all the product in shopping cart.
 
 ## 2. Add product to shopping cart
 - As a unauthenticated user or authenticated user, I want to add the product to my shopping cart.
+- When I add a new product to the shopping cart, it should shows on the top of the shopping cart page.
+- When I add a new product to the shopping cart, the total price in shopping cart will be change.
 
 ## 3. Remove product to shopping cart
 - As a unauthenticated user or authenticated user, I want to remove the product from my shopping cart.
+- When I remove a product in the shopping cart, the total price in shopping cart will be change.
 
 
 
