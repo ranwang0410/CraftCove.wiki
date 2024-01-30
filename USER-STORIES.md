@@ -26,13 +26,24 @@
 
 - As a authenticated user, I want see the error message (Fill out all of the required fields correctly in order to save.) when I click the save and continue button.
 
--As a authenticated user, when I create a new product, it will navigate to the home page and see the new product on the landing page. Also, I can find my product in shop manage page, the shop manage button will also show on the header.
+- As a authenticated user, when I create a new product, it will navigate to the home page and see the new product on the landing page. Also, I can find my product in shop manage page, the shop manage button will also show on the header.
 
 ## 3. Update a product
--As a authenticated user, when I click the shop manage button, I can click the update button and update the product I created.
+- As a authenticated user, when I click the shop manage button, I can click the update button and update the product I created.
 
-##4. Delete a product
--As a authenticated user, when I click the shop manage button, I can delete button and delete the product I created.
+## 4. Delete a product
+- As a authenticated user, when I click the shop manage button, I can delete button and delete the product I created.
+
+# Feature: Shopping Cart
+## 1. View all the product in shopping cart
+- As a unauthenticated user or authenticated user, I want to view all products added to their cart.
+
+## 2. Add product to shopping cart
+- As a unauthenticated user or authenticated user, I want to add the product to my shopping cart.
+
+## 3. Remove product to shopping cart
+- As a unauthenticated user or authenticated user, I want to remove the product from my shopping cart.
+
 
 
 
