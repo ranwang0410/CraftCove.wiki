@@ -21,14 +21,14 @@
 - As a unauthenticated user or authenticated user, I can see all the products in the landing page.
 - As a unauthenticated user or authenticated user, when I click a product in the landing page, it will goes into product detail page, it will shows the product name, price description, reviews and rating, and the add to cart button. When I click the add to cart button, the product can be added in to the shopping cart.
 
-##2. Create a product
+## 2. Create a product
 - As a authenticated user, I can create a new product, it need the shop name(Between 4-20 characters,No special characters, spaces, or accented letters, error message:Looks like CreamBaby is already taken./ Great thinking! This name's available!), photo, product name, desc, category, price.
 
 - As a authenticated user, I want see the error message (Fill out all of the required fields correctly in order to save.) when I click the save and continue button.
 
 -As a authenticated user, when I create a new product, it will navigate to the home page and see the new product on the landing page. Also, I can find my product in shop manage page, the shop manage button will also show on the header.
 
-##3. Update a product
+## 3. Update a product
 -As a authenticated user, when I click the shop manage button, I can click the update button and update the product I created.
 
 ##4. Delete a product
