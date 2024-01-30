@@ -23,4 +23,10 @@
 # Favorites
 - Users should be able to view all of their favorite products.
 - Users should be able to favorite products.
-Users should be able to delete products from their favorites.
+- Users should be able to delete products from their favorites.
+# Search
+- Users should be able to search for products.
+- Users should be able to view the results of their search.
+# Past Orders/Reorder
+- Users should be able to view their past orders.
+- Users should be able to reorder any of their past orders.
